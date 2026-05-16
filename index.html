@@ -17,51 +17,68 @@
 <body>
   <header>
     <h1>EverCalm — Confidentiality & Privacy</h1>
-    <div class="small">Effective date: <strong>September 16, 2025</strong></div>
+    <div class="small">Effective date: <strong>May 16, 2026</strong></div>
   </header>
 
   <section>
     <h2>Overview</h2>
-    <p>EverCalm is a simple relaxation app. This page explains what information EverCalm collects and how that information is used. We do <strong>not</strong> collect health or physiological data in this version of the app.</p>
+    <p>EverCalm is a simple relaxation app. This page explains what information EverCalm collects and how that information is used. We do <strong>not</strong> collect health or physiological data, and no personal data is uploaded to any server controlled by us.</p>
   </section>
 
   <section>
     <h2>Data we collect</h2>
+    <p>EverCalm reads and stores the following data <strong>locally on your device only</strong>. Nothing in this list is transmitted off the device by EverCalm:</p>
     <ul>
-      <li><strong>Device language (default):</strong> The app reads the phone's default language to display the right UI and text. This is the only data EverCalm collects directly.</li>
-      <li><strong>Music integration (Spotify):</strong> If you use EverCalm's music screen that integrates with Spotify, Spotify may collect data about your use of the Spotify service according to Spotify's own privacy policy. EverCalm does not control Spotify's data collection—please consult Spotify's privacy documentation for details.</li>
+      <li><strong>Device language:</strong> The app reads your phone's default language at first launch to display the right UI text.</li>
+      <li><strong>Language preference:</strong> If you change the language manually in EverCalm's settings, your choice is saved locally so the app remembers it next time.</li>
+      <li><strong>Daily reminder times:</strong> If you enable daily reminders (up to three per day), the times you set and the on/off state are saved locally so EverCalm can schedule the notifications.</li>
+      <li><strong>Music integration (Spotify):</strong> If you use EverCalm's music screen that integrates with Spotify, Spotify may collect data about your use of the Spotify service according to Spotify's own privacy policy. EverCalm itself does not log, store, or transmit your Spotify access token or playback information.</li>
     </ul>
   </section>
 
   <section>
     <h2>How we use the data</h2>
-    <p>We use the phone language only to present the app in the appropriate language. We do not use it for profiling, advertising, or any analytics. We do not sell or rent any personal data.</p>
+    <p>The locally-stored preferences are used solely to make the app behave the way you set it up: showing the right language, and firing reminder notifications at the times you chose. We do not use any of it for profiling, advertising, or analytics. We do not sell or rent any personal data.</p>
+  </section>
+
+  <section>
+    <h2>Permissions EverCalm requests</h2>
+    <ul>
+      <li><code>INTERNET</code> — used only by the Spotify integration to talk to Spotify's servers when you choose to connect.</li>
+      <li><code>POST_NOTIFICATIONS</code> (Android 13+) — required to deliver the daily reminder notifications you opt into. EverCalm asks for this permission only the first time you enable reminders, and the OS lets you revoke it at any time in your system settings.</li>
+      <li><code>RECEIVE_BOOT_COMPLETED</code> — used only to re-schedule your reminders after the device restarts, so reminders survive a reboot. No code runs at boot beyond re-arming alarms.</li>
+    </ul>
   </section>
 
   <section>
     <h2>Third parties</h2>
-    <p>The only third-party interaction that may occur is when you connect to Spotify via the music screen. Any data collected by Spotify is governed by Spotify's terms and privacy policy. EverCalm does not share additional personal data with advertisers or other third parties.</p>
+    <p>The only third-party interaction that may occur is when you connect to Spotify via the music screen. Any data collected by Spotify is governed by Spotify's terms and privacy policy. EverCalm does not share data with advertisers, analytics services, or other third parties.</p>
   </section>
 
   <section>
     <h2>Storage & security</h2>
-    <p>EverCalm does not upload or persist any personal data to our servers in this release. The phone language is read locally and not transmitted. If you connect to third-party services (for example Spotify) those services may transmit data according to their own policies.</p>
+    <p>EverCalm does not upload or persist any personal data to our servers in this release. All locally-stored preferences (language choice, reminder times) live in the app's private storage area on your device and are not accessible to other apps. They are removed automatically if you uninstall EverCalm.</p>
+    <p>If you connect to third-party services (for example Spotify) those services may transmit data according to their own policies.</p>
   </section>
 
   <section>
     <h2>Retention & deletion</h2>
-    <p>Since EverCalm does not collect or store identifiable user data (other than the device language read locally), there is no user data stored on our servers to delete. If you unlink or stop using a third-party service (e.g. Spotify), see that provider's settings to control or delete data they may hold.</p>
+    <p>Because EverCalm does not collect or store identifiable user data on any server, there is no remote data to delete. To remove the locally-stored preferences (language, reminder times), you have two options at any time:</p>
+    <ul>
+      <li>Open Android Settings → Apps → EverCalm → Storage → <strong>Clear data</strong>, or</li>
+      <li>Uninstall EverCalm.</li>
+    </ul>
+    <p>If you unlink or stop using Spotify, see Spotify's settings to control or delete data they may hold.</p>
   </section>
 
   <section>
     <h2>Contact</h2>
-    <p>Contact email: </p>
-    <p class="small">leandre.dubey@gmail.com</p>
+    <p>Questions about this notice can be sent to <a class="mail" href="mailto:leandre.dubey@gmail.com">leandre.dubey@gmail.com</a>.</p>
   </section>
 
   <section>
     <h2>Changes to this notice</h2>
-    <p>We may update this page if EverCalm's data practices change. Material changes will include a new effective date here.</p>
+    <p>We may update this page if EverCalm's data practices change. Material changes will include a new effective date at the top.</p>
   </section>
 </body>
 </html>
